@@ -1,5 +1,20 @@
 # 💫 About Me:
-🔭 I’m currently working on a bachelor's project called GHA, where I’m developing a containerised monitoring and analytics system that connects edge devices via MQTTs and Mosquitto, streams data through Filebeat and Logstash into OpenSearch and Elasticsearch for storage and querying, and integrates Grafana dashboards for live visualization while managing service deployment with Docker Compose.<br>👯 I’m open to collaborating on software engineering projects that involve creative problem-solving, system design, or data-driven development. I’m also looking for full-time opportunities as a Junior/Graduate Software Engineer, where I can contribute to building reliable, efficient, and secure software solutions.<br>🤝 I’m looking to learn from and collaborate with others experienced in software architecture, cloud infrastructure, and large-scale distributed systems.<br>🌱 I’m currently learning machine learning, Python, Microsoft SQL Server, Power BI and data visualisation.<br>💬 Ask me about backend development, data systems, distributed architectures, containerization with Docker, or how to build secure and scalable applications using modern software engineering practices.<br>⚡ Fun fact: I’ve always been fascinated by cybersecurity and how small design choices can impact a system’s security. I like exploring vulnerabilities, understanding how networks work and how data travels, and how it's exploited.
+## 👋 About Me
+
+Software Engineer focused on backend systems, distributed architectures, and data-intensive applications.
+
+I enjoy building end-to-end systems — from APIs and services to event-driven data pipelines — with a focus on scalability, reliability, and clean design.
+
+Recently worked as a Backend Engineer intern in a fintech environment, contributing to production systems using .NET and modern backend practices.
+
+💡 Interested in:
+- Backend development & system design  
+- Data pipelines & real-time processing  
+- Distributed systems and scalable architectures  
+
+🚀 Open to full-time opportunities as a Software Engineer.
+
+💬 Ask me about backend development, APIs, data systems, or building scalable applications.
 
 
 ## 🌐 Socials:
